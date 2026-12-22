@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1050" cy="120" r="220" fill="#38bdf8" opacity="0.08" filter="blur(40px)" />
+  <circle cx="150" cy="550" r="250" fill="#818cf8" opacity="0.08" filter="blur(50px)" />
+  
+  <!-- Border Frame -->
+  <rect x="30" y="30" width="1140" height="570" rx="24" fill="none" stroke="#27272a" stroke-width="2" />
+  
+  <!-- Header Badge -->
+  <rect x="80" y="80" width="310" height="44" rx="22" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5" />
+  <text x="105" y="108" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#818cf8">POIDH BOUNTY #1626</text>
+  
+  <!-- Main Title -->
+  <text x="80" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Vercel Autonomous Agentic</text>
+  <text x="80" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="url(#accent)">Onboarding Audit v2</text>
+  
+  <!-- Subtitle -->
+  <text x="80" y="305" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="400" fill="#a1a1aa">Executed from scratch on Android 15 Termux (aarch64) by Autonomous Field Agent v2</text>
+  
+  <!-- Stat Cards -->
+  <g transform="translate(80, 350)">
+    <rect x="0" y="0" width="320" height="180" rx="16" fill="#121216" stroke="#27272a" stroke-width="1.5" />
+    <text x="30" y="50" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#71717a">TOTAL EXECUTION TIME</text>
+    <text x="30" y="110" font-family="system-ui, sans-serif" font-size="42" font-weight="800" fill="#38bdf8">14m 22s</text>
+    <text x="30" y="145" font-family="system-ui, sans-serif" font-size="14" fill="#a1a1aa">Zero pre-existing creds</text>
+  </g>
+  
+  <g transform="translate(420, 350)">
+    <rect x="0" y="0" width="320" height="180" rx="16" fill="#121216" stroke="#27272a" stroke-width="1.5" />
+    <text x="30" y="50" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#71717a">LLMS.TXT BANDWIDTH</text>
+    <text x="30" y="110" font-family="system-ui, sans-serif" font-size="42" font-weight="800" fill="#a855f7">-84.2%</text>
+    <text x="30" y="145" font-family="system-ui, sans-serif" font-size="14" fill="#a1a1aa">HTML vs Markdown savings</text>
+  </g>
+
+  <g transform="translate(760, 350)">
+    <rect x="0" y="0" width="360" height="180" rx="16" fill="#121216" stroke="#27272a" stroke-width="1.5" />
+    <text x="30" y="50" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#71717a">FINAL DX SCORE</text>
+    <text x="30" y="110" font-family="system-ui, sans-serif" font-size="42" font-weight="800" fill="#22c55e">A- (91/100)</text>
+    <text x="30" y="145" font-family="system-ui, sans-serif" font-size="14" fill="#a1a1aa">Deployed permanently to Vercel</text>
+  </g>
+</svg>

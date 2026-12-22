@@ -1,0 +1,29 @@
+{
+  "startedAt": "2026-12-22T16:27:57.139Z",
+  "updatedAt": "2026-12-22T16:44:53.178Z",
+  "wallTimeMs": 1012820,
+  "totalSteps": 87,
+  "statusCounts": {
+    "ok": 48,
+    "friction": 9,
+    "self_healed": 0,
+    "rate_limit": 30,
+    "error": 0
+  },
+  "tokens": {
+    "input": 365803,
+    "output": 28664,
+    "total": 394467
+  },
+  "rateLimits": {
+    "hits429": 7,
+    "hits503": 23,
+    "waitMs": 378000,
+    "modelFallbacks": 7
+  },
+  "modelsUsed": {
+    "gemini-3.5-flash-lite": 60
+  },
+  "vercelSpendUsd": 0,
+  "llmSpendUsd": 0
+}
